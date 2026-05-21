@@ -26,15 +26,17 @@
 ![Snake animation](https://github.com/YOUR_USERNAME/makeshkumar14/blob/output/github-contribution-grid-snake.svg)
 ## 🚀 Projects
 
-* Quiz Game (C++)
-* Blood Donation Database
+* Ai Face attend
+* Crime radar
+* Meme coins
+  
 
 ---
 
 ## 📈 Current Focus
 
 * DSA preparation
-* Backend (Flask)
+* Development
 
 ---
 
