@@ -39,7 +39,3 @@
 * Development
 
 ---
-
-## 🌐 Connect
-
-* LinkedIn: Add later
