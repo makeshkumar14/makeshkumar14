@@ -12,16 +12,16 @@
 
 <!-- 3. SOCIAL & PROFILE BADGES -->
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
+  <a href="https://linkedin.com/in/makesh-kumar-j/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://youtube.com/@AivolutionEra">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:makesh.pyo@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=makeshkumar14&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -51,27 +51,27 @@
 ### 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/YOUR_USERNAME/REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_1&theme=tokyonight&border_color=38BDF8" />
+  <a href="https://github.com/makeshkumar14/AI-project-face-recognition-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makeshkumar14&repo=AI-project-face-recognition-&theme=tokyonight&border_color=38BDF8" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME/REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_2&theme=tokyonight&border_color=38BDF8" />
+  <a href="https://github.com/makeshkumar14/LET-S-WATCH">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makeshkumar14&repo=LET-S-WATCH&theme=tokyonight&border_color=38BDF8" />
   </a>
 </div>
 
-*(Tip: Replace `REPO_1` and `REPO_2` with your actual repository names, or delete this section if you want to use GitHub's native "Pinned Repositories" feature instead.)*
+
 
 ---
 
 ### 📊 GitHub Analytics & Streak
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=38BDF8" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&border_color=38BDF8" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=makeshkumar14&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=38BDF8" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makeshkumar14&layout=compact&langs_count=8&theme=tokyonight&border_color=38BDF8" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&border=38BDF8" />
+  <img src="https://streak-stats.demolab.com?user=makeshkumar14&theme=tokyonight&border=38BDF8" />
 </div>
 
 ---
@@ -79,7 +79,7 @@
 ### 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=makeshkumar14&theme=tokyonight&no-frame=true&row=1&column=6" />
 </div>
 
 ---
@@ -88,9 +88,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/pacman-contribution-graph-dark.svg" />
   </picture>
 </div>
 
@@ -100,9 +100,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Snake" src="https://raw.githubusercontent.com/makeshkumar14/makeshkumar14/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
