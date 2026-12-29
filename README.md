@@ -57,10 +57,10 @@
 
 <div align="center">
   <a href="https://github.com/makeshkumar14/AI-project-face-recognition-">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=AI-project-face-recognition-&theme=tokyonight&border_color=38BDF8" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=AI-project-face-recognition-&theme=tokyonight&border_color=38BDF8&v=2" />
   </a>
   <a href="https://github.com/makeshkumar14/LET-S-WATCH">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=LET-S-WATCH&theme=tokyonight&border_color=38BDF8" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=LET-S-WATCH&theme=tokyonight&border_color=38BDF8&v=2" />
   </a>
 </div>
 
