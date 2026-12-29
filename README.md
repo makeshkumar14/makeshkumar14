@@ -12,6 +12,7 @@
 
 <!-- 3. SOCIAL & PROFILE BADGES -->
 <div align="center">
+<a href="https://leetcode.com/u/Makeshkumar14/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://linkedin.com/in/makesh-kumar-j/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -78,6 +79,12 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=makeshkumar14&theme=tokyonight&border=38BDF8" />
 </div>
+
+---
+
+### LeetCode
+
+<div align="center"><a href="https://leetcode.com/u/Makeshkumar14/"><img src="https://github-readme-leetcode-card.romitsagu.com/Makeshkumar14?theme=dark&show=graph" alt="LeetCode stats and submission activity" /></a></div>
 
 ---
 
