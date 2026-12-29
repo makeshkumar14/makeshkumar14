@@ -43,7 +43,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,react,vite,fastapi,nodejs,mysql,docker,git,github,linux,vscode,figma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,react,vite,fastapi,nodejs,mysql,docker,git,github,vscode&perline=8" />
 </div>
 
 ---
