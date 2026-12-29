@@ -1,6 +1,6 @@
 <!-- 1. ANIMATED WAVE HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d8ff,100:6366f1&height=200&section=header&text=Hi%2C%20I'm%20Max!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d8ff,100:6366f1&height=200&section=header&text=Hi%2C%20I%27m%20Max%21&fontSize=45&fontColor=ffffff" width="100%" />
 </div>
 
 <!-- 2. DYNAMIC TYPING SUB-HEADER -->
@@ -52,10 +52,10 @@
 
 <div align="center">
   <a href="https://github.com/makeshkumar14/AI-project-face-recognition-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makeshkumar14&repo=AI-project-face-recognition-&theme=tokyonight&border_color=38BDF8" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=AI-project-face-recognition-&theme=tokyonight&border_color=38BDF8" />
   </a>
   <a href="https://github.com/makeshkumar14/LET-S-WATCH">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makeshkumar14&repo=LET-S-WATCH&theme=tokyonight&border_color=38BDF8" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=makeshkumar14&repo=LET-S-WATCH&theme=tokyonight&border_color=38BDF8" />
   </a>
 </div>
 
@@ -66,20 +66,12 @@
 ### 📊 GitHub Analytics & Streak
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=makeshkumar14&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=38BDF8" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makeshkumar14&layout=compact&langs_count=8&theme=tokyonight&border_color=38BDF8" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=makeshkumar14&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=38BDF8" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=makeshkumar14&layout=compact&langs_count=8&theme=tokyonight&border_color=38BDF8" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=makeshkumar14&theme=tokyonight&border=38BDF8" />
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=makeshkumar14&theme=tokyonight&no-frame=true&row=1&column=6" />
 </div>
 
 ---
