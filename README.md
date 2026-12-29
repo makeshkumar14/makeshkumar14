@@ -31,10 +31,10 @@
 <img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
 
 - 🔭 Currently building **AI-powered applications, computer vision pipelines, and browser extensions**
-- 🌱 Deep-diving into **Machine Learning, System Design, and Data Structures & Algorithms**
+- 🌱 Deep-diving into **Machine Learning, making websites using coding tools, and Data Structures & Algorithms**
 - 🛠️ Prefer building core logic from first principles rather than relying on black-box wrappers
 - 🎯 Focused on shipping clean, fast, and practical software
-- ⚡ Fun fact: Hard sci-fi movies and strategy games keep my brain sharp
+- 💡 Interested in learning **Generative AI, RAG, LLMs, and Agentic AI**
 
 <br clear="right"/>
 
@@ -44,6 +44,11 @@
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c,js,react,vite,fastapi,nodejs,mysql,docker,git,github,vscode&perline=8" />
+  <br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://opencode.ai/brand/files/opencode-logo-dark-square.svg" /><img src="https://opencode.ai/brand/files/opencode-logo-light-square.svg" alt="OpenCode" width="48" height="48" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/dark/cursor.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/cursor.png" alt="Cursor" width="48" height="48" /></picture>
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/codex-color.svg" alt="Codex" width="48" height="48" />
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/antigravity-color.svg" alt="Antigravity" width="48" height="48" />
 </div>
 
 ---
