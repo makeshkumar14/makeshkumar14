@@ -1,12 +1,12 @@
 <!-- 1. ANIMATED WAVE HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d8ff,100:6366f1&height=200&section=header&text=Hi%2C%20I%27m%20Max%21&fontSize=45&fontColor=ffffff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d8ff,100:6366f1&height=200&section=header&text=Hi%2C%20I%27m%20Makesh%21&fontSize=45&fontColor=ffffff" width="100%" />
 </div>
 
 <!-- 2. DYNAMIC TYPING SUB-HEADER -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI+%26+Computer+Vision+Systems;Engineering+Scalable+Backends+from+First+Principles;Full-Stack+Web+%26+Browser+Extension+Developer;Solving+Problems+with+C%2B%2B+%26+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI+%26+Computer+Vision+Systems;Engineering+Scalable+Backends+from+First+Principles;Full-Stack+Web+%26+Browser+Extension+Developer;Solving+Problems+with+C%2B%2B+%26+Python" alt="Typing SVG" />
   </a>
 </div>
 
